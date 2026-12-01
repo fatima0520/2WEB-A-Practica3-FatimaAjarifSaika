@@ -14,10 +14,11 @@
     --text-h2: clamp(1.7rem, 1.267rem + 1.444vw, 3rem);
     --text-h3: clamp(1.5rem, 1.2rem + 1.8vw, 2rem);
 
-    --gold: #c6a46a;
+    --gold: #c5a46b;
     --white: #FFFFFF;
-    --black: #171717;
-    --charcoal: #292827;
+    --black: #0c0c0c;
+    --charcoal: #272625;
+    --black2: #161514;
 
 
     --padding: clamp(2rem, 0.667rem + 4.444vw, 6rem);
@@ -489,8 +490,8 @@ body.menu-open {
 
             }
 
-            
-            
+
+
         }
     }
 
