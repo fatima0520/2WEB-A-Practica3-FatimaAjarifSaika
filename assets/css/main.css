@@ -320,7 +320,7 @@ body.menu-open {
 
             padding-block: clamp(.8rem, 2vh, 1.2rem);
 
-            font-size: clamp(2rem, 1.33rem + 2.222vw, 4rem);
+            font-size: clamp(1.7rem, 1.33rem + 2.222vw, 3rem);
             font-weight: 400;
 
             border-bottom: 1px solid rgba(255, 255, 255, .2);
