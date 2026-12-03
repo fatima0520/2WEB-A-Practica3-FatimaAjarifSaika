@@ -9,7 +9,7 @@
     --font-body: "Montserrat", sans-serif;
 
 
-    /* DISPLAY SIZES */
+    /* DISPLAY SIZE */
     --text-h1: clamp(2rem, 0.333rem + 5.556vw, 7.5rem);
     --text-h2: clamp(1.7rem, 1.267rem + 1.444vw, 3rem);
     --text-h3: clamp(1.5rem, 1.2rem + 1.8vw, 2rem);
