@@ -60,7 +60,7 @@ footer {
     background: rgba(23, 23, 23, 0.8);
     backdrop-filter: blur(12px);
 
-    
+
     .header {
         width: min(calc(100% - 5rem), 1840px);
         margin-inline: auto;
@@ -100,7 +100,7 @@ footer {
     }
 }
 
-/* BOTÓN HAMBURGUESA */
+/* HAMBURGER BUTTON */
 .menu-toggle {
     position: relative;
     display: none;
@@ -169,7 +169,7 @@ footer {
 
         transition: color .3s ease;
 
-        /* SUBRAYADO */
+        /* UNDERLINE */
         &::before {
             content: "";
             position: absolute;
@@ -197,7 +197,7 @@ footer {
     }
 }
 
-/* BOTÓN BOOK A TABLE */
+/* BOOK A TABLE BUTTON */
 .header-btn {
     flex-shrink: 0;
 }
@@ -237,9 +237,7 @@ footer {
     }
 }
 
-/* ----------------------------------
-   MENÚ ABIERTO
----------------------------------- */
+/* OPEN MENU */
 
 body.menu-open {
     overflow: hidden;
@@ -264,9 +262,6 @@ body.menu-open {
     }
 }
 
-/* ----------------------------------
-   TABLET Y MÓVIL
----------------------------------- */
 
 @media screen and (max-width: 900px) {
 
@@ -275,7 +270,7 @@ body.menu-open {
         order: 2;
     }
 
-    /* OCULTAR BOTÓN DE RESERVA */
+   /* HIDE RESERVATION BUTTON */
     .header-btn {
         display: none;
     }
@@ -314,7 +309,7 @@ body.menu-open {
             visibility 0s linear .6s,
             transform .6s ease-in-out;
 
-        /* ENLACES EN VERTICAL */
+       /* VERTICAL LINKS */
         a {
             width: 100%;
 
@@ -328,7 +323,7 @@ body.menu-open {
             transition: color .3s ease,
                 transform .3s ease-in-out;
 
-            /* DESACTIVAR SUBRAYADO */
+       /* DISABLE UNDERLINE */     
             &::before {
                 display: none;
             }
@@ -341,7 +336,7 @@ body.menu-open {
         }
     }
 
-    /* MOSTRAR MENÚ */
+  /* SHOW MENU */
     body.menu-open .navbar {
         opacity: 1;
         visibility: visible;
@@ -355,9 +350,7 @@ body.menu-open {
     }
 }
 
-/* ----------------------------------
-   MÓVIL
----------------------------------- */
+  
 
 @media screen and (max-width: 640px) {
 
@@ -429,7 +422,7 @@ body.menu-open {
     .hero-container {
         padding-left: var(--padding);
         padding-right: var(--padding);
-        /*Para que me funcione el z-index pongo otra vez el relative*/
+        /* To make the z-index work, I set position: relative again. */
         position: relative;
         z-index: 1;
 
@@ -453,7 +446,6 @@ body.menu-open {
                 font-size: clamp(2.5rem, 2rem + 1.667vw, 4rem);
                 font-weight: 400;
                 color: var(--white);
-                /*si vas a cambiar de img recuerda que lo has piestrpo en center */
                 text-align: center;
 
                 strong {

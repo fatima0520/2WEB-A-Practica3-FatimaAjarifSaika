@@ -311,7 +311,6 @@
 .separation {
     background-image: url(../img/separation.png);
     background-size: cover;
-    /* Desplaza el encuadre ligeramente hacia la derecha y hacia abajo para ajustar la zona visible de la imagen. */
     background-position: 70% 60%;
     background-repeat: no-repeat;
     width: 100%;
@@ -449,7 +448,7 @@
                             background: rgb(198, 164, 106, 0.8);
 
                             opacity: 0;
-                            /* para que no aparezca hasta el hover */
+                           /* So it only appears on hover. */
                             transform: translateY(1rem);
                             transition: opacity .4s ease, transform .5s ease-in-out;
 
@@ -646,7 +645,7 @@
 
                         span {
                             margin-top: auto;
-                            /* empuja el span al final para que queden alineados */
+                           /* Pushes the span to the end so they stay aligned. */
                             font-size: .65rem;
                             color: var(--gold);
                             font-family: var(--font-body);
