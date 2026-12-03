@@ -60,7 +60,7 @@ footer {
     background: rgba(23, 23, 23, 0.8);
     backdrop-filter: blur(12px);
 
-    /* CONTENEDOR PRINCIPAL */
+    
     .header {
         width: min(calc(100% - 5rem), 1840px);
         margin-inline: auto;
